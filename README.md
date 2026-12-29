@@ -199,3 +199,11 @@ src/                           Frontier/from-scratch implementations
 tests/                         Unit and integration tests
 tools/                         Dataset and report utilities
 ```
+
+## Research-grade evaluation architecture
+
+The target compares exact deterministic keys, rubric/rule grading, classical ML, RAG/LLM judging and an evidence-grounded hybrid ensemble. The repository already has valuable rubric-aware, symbolic-math, OCR and uncertainty work, but its README explicitly separates live measurements from simulated/scripted benchmark artifacts and notes limited engine coverage.
+
+The most reusable contributions are evaluation methodology: student-level leakage-safe splits, rubric criterion evidence, calibration/abstention, blind comparisons, human adjudication and honest live-vs-simulated labels. Exam models and exam metrics do not automatically transfer to story or video quality.
+
+See [Grading and evaluation model research architecture](docs/GRADING_AND_EVALUATION_MODEL_RESEARCH_ARCHITECTURE_2026-12-30.md).
