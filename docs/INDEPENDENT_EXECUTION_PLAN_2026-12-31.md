@@ -72,3 +72,23 @@ Keep this as a reusable library/CLI/worker unless a genuine cross-agent runtime 
 ## First task
 
 Audit each current benchmark row and label it LIVE, SIMULATED, CALIBRATED, INFERRED or PENDING; then define one reproducible gold evaluation set for a single supported grading task.
+
+
+### Phase 7 — Evaluator SkillManifest and task-family SkillPacks
+
+**Status:** PLANNED after standalone evaluator interfaces and reproducibility gates.
+
+- Publish SkillManifest for evidence-grounded evaluation; distinguish documentation, evaluator implementation and evaluation status.
+- Compose packs for OCR QA, deterministic/rubric scoring, symbolic math, RAG/LLM judging, calibration and expert adjudication.
+- Define task-specific exclusions: exam metrics cannot automatically evaluate creative, app or video quality.
+- Declare evaluator capability refs and human-review requirement separately from the skill text.
+
+**Exit:** manifests and pack examples validate and missing gold/reference data blocks evaluation claims.
+
+### Phase 8 — Skill evaluation and cross-domain reuse
+
+- Run trigger positive/negative cases and compare baseline, skill-only and composed pack.
+- Evaluate calibration, abstention, rubric grounding, evidence span correctness, subgroup performance and cost.
+- Create separate domain rubrics before reuse in Brain-Strom, ShortsLM, UI/UX or creative agents.
+
+**Exit:** reusable component claims cite an actual EvaluationRun; simulated benchmarks stay labelled and no cross-domain score transfer is made without validation.
