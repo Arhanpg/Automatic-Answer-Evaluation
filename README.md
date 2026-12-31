@@ -212,3 +212,10 @@ See [Grading and evaluation model research architecture](docs/GRADING_AND_EVALUA
 ## Ecosystem capability plan
 
 See the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md) for standalone phases, evaluation evidence and optional integration boundaries.
+
+
+## Project-owned skill
+
+- [skills/evidence-grounded-evaluator/SKILL.md](skills/evidence-grounded-evaluator/SKILL.md) — Evidence-grounded evaluator skill.
+- [SkillManifest](skills/evidence-grounded-evaluator/skill-manifest.json) — draft metadata; implementation/evaluation remains documented/planned until tested.
+- Generic skill dependencies and cross-repository routing: [ecosystem skill matrix](https://github.com/Arhanpg/Skills.md-/blob/main/docs/ECOSYSTEM_SKILL_ROUTING_MATRIX_2026-12-31.md).
