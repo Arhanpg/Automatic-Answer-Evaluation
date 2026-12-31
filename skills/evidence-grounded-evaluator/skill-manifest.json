@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0.0",
+  "skill_id": "evidence-grounded-evaluator",
+  "skill_version": "0.1.0",
+  "display_name": "Evidence-Grounded Evaluator",
+  "description": "First-party instruction skill owned by Automatic-Answer-Evaluation.",
+  "owner_repository": "Arhanpg/Automatic-Answer-Evaluation",
+  "kind": "INSTRUCTION_ONLY",
+  "lifecycle_status": "DRAFT",
+  "implementation_status": "DOCUMENTED",
+  "evaluation_status": "PLANNED",
+  "entrypoint": {
+    "format": "AGENT_SKILL_MD",
+    "path": "skills/evidence-grounded-evaluator/SKILL.md",
+    "uri": null
+  },
+  "activation": {
+    "triggers": [
+      "Evaluate answers or model outputs against a versioned rubric"
+    ],
+    "non_triggers": [
+      "Claim truth from an unvalidated model score or apply exam metrics to creative tasks"
+    ]
+  },
+  "dependencies": [
+    {
+      "skill_id": "data-ai.llm-evaluation",
+      "version_range": "*",
+      "required": true
+    },
+    {
+      "skill_id": "data-ai.data-analysis",
+      "version_range": "*",
+      "required": true
+    },
+    {
+      "skill_id": "testing.agent-skill-evaluation",
+      "version_range": "*",
+      "required": false
+    }
+  ],
+  "capability_refs": [],
+  "input_schema_uris": [],
+  "output_schema_uris": [],
+  "effect_policy": {
+    "risk_class": "HIGH",
+    "side_effects": [
+      "READ_ONLY",
+      "LOCAL_MUTATION"
+    ],
+    "auth_scopes": [],
+    "approval_required": true
+  },
+  "data_policy": {
+    "data_classes": [
+      "INTERNAL",
+      "CONFIDENTIAL",
+      "PERSONAL"
+    ],
+    "rights_requirements": [
+      "Dataset and responses must have approved processing/retention rights"
+    ],
+    "retention_class": null,
+    "untrusted_inputs": true
+  },
+  "resource_requirements": {
+    "classes": [
+      "CPU",
+      "GPU",
+      "HUMAN_REVIEW"
+    ],
+    "max_concurrency": 1,
+    "estimated_memory_mb": null,
+    "estimated_vram_mb": null
+  },
+  "execution": {
+    "timeout_seconds": 1800,
+    "max_attempts": 1,
+    "idempotent": false,
+    "cancellation": "COOPERATIVE",
+    "budget_ref": null
+  },
+  "compatibility": {
+    "agent_runtimes": [
+      "Codex",
+      "Antigravity"
+    ],
+    "platforms": [
+      "Windows",
+      "Linux",
+      "macOS"
+    ],
+    "toolchain_constraints": []
+  },
+  "validation": {
+    "suite_path": null,
+    "evaluation_run_refs": [],
+    "release_thresholds": {},
+    "last_evaluated_at": null
+  },
+  "provenance": {
+    "source_kind": "FIRST_PARTY",
+    "source_repository": "Arhanpg/Automatic-Answer-Evaluation",
+    "source_commit": "28d45428fb0f9449b0eba318196d3dc159fc93ea",
+    "upstream_uri": null,
+    "upstream_revision": null,
+    "license_spdx": null,
+    "license_status": "UNKNOWN",
+    "content_sha256": null
+  }
+}
