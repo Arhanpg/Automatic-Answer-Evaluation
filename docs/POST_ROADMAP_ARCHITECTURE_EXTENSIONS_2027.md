@@ -49,3 +49,18 @@ Publish an evaluation capability only after quality gates, health and contract t
 For each phase, audit the latest commit and actual baseline; define scope, dependencies and acceptance tests; design before implementation; preserve domain ownership; run relevant unit, integration, contract, negative, security/rights, cancellation/recovery, performance and domain evaluations; update runbooks and rollback evidence. Mark PASS only with exact commit, toolchain, commands, results and retained artifacts. Boss readiness is a separate gate after standalone quality and contract conformance.
 
 **No automatic deployment, publication, spend, merge or destructive data action is authorized by this proposal.** See the [ecosystem phase and skills adoption programme](https://github.com/Arhanpg/Skills.md-/blob/main/docs/SKILL_ADOPTION_AND_PHASE_EXTENSION_2026-12-31.md) and [shared skill contract architecture](https://github.com/Arhanpg/New-Architecture-/blob/main/docs/SKILL_CONTRACTS_AND_PHASED_ADOPTION_2026-12-31.md).
+
+
+
+## 6. Evaluation of social intelligence and media-production outputs (proposed)
+
+Monid's public model provides discover/inspect/run/result operations with endpoint-specific schemas, price and provider response metadata. MoneyPrinterTurbo provides downstream scripts, narration, subtitles and rendered media. Evaluation must score outputs against underlying retrieved evidence and actual media postconditions, not only an LLM's opinion.
+
+### Automatic-Answer-Evaluation phases 13–18 (append-only)
+- **Phase 13:** Define evaluation input contracts for source-linked social items, transcript segments, scripts, captions, metadata and rendered-media QA reports.
+- **Phase 14:** Score relevance, freshness, source support, entity matching, deduplication, timestamp validity and completeness of social collection.
+- **Phase 15:** Evaluate script/hook/narrative/CTA quality, source factuality, spoken duration, originality, accessibility and platform policy.
+- **Phase 16:** Evaluate transcript/subtitle alignment, reading speed, readability, language/code-switch accuracy and evidence coverage.
+- **Phase 17:** Calibrate confidence and uncertainty; retain human adjudication, disagreement, rubric version and source-level evidence.
+- **Phase 18:** Run regression evaluations across providers/models/time windows; disclose missing coverage and sampling bias.
+
