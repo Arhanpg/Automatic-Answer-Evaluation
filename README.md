@@ -207,3 +207,8 @@ The target compares exact deterministic keys, rubric/rule grading, classical ML,
 The most reusable contributions are evaluation methodology: student-level leakage-safe splits, rubric criterion evidence, calibration/abstention, blind comparisons, human adjudication and honest live-vs-simulated labels. Exam models and exam metrics do not automatically transfer to story or video quality.
 
 See [Grading and evaluation model research architecture](docs/GRADING_AND_EVALUATION_MODEL_RESEARCH_ARCHITECTURE_2026-12-30.md).
+
+
+## Ecosystem capability plan
+
+See the [Independent execution plan](docs/INDEPENDENT_EXECUTION_PLAN_2026-12-31.md) for standalone phases, evaluation evidence and optional integration boundaries.
