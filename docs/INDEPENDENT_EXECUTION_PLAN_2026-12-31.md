@@ -92,3 +92,12 @@ Audit each current benchmark row and label it LIVE, SIMULATED, CALIBRATED, INFER
 - Create separate domain rubrics before reuse in Brain-Strom, ShortsLM, UI/UX or creative agents.
 
 **Exit:** reusable component claims cite an actual EvaluationRun; simulated benchmarks stay labelled and no cross-domain score transfer is made without validation.
+
+
+## SkillPack and future architecture references
+
+- [Repository phase SkillPack](../skill-packs/phase-skill-pack.v1.json)
+- [Append-only post-roadmap architecture extensions](POST_ROADMAP_ARCHITECTURE_EXTENSIONS_2027.md)
+- [Central skill adoption and governance programme](https://github.com/Arhanpg/Skills.md-/blob/main/docs/SKILL_ADOPTION_AND_PHASE_EXTENSION_2026-12-31.md)
+
+The SkillPack is a phase-selection overlay, not proof of runtime skill loading or callable capability readiness. Preserve the canonical phase numbering above.
