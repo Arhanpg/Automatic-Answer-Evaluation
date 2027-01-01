@@ -76,6 +76,48 @@
       "requirement": "RECOMMENDED",
       "precedence": 80,
       "reason": "Apply when the phase changes the related boundary or deliverable."
+    },
+    {
+      "skill_id": "ecc.agent-eval",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for orchestration or evaluator work. Review the source and adapt to the target harness and evaluation policy; this reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "ecc.agent-self-evaluation",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for orchestration or evaluator work. Review the source and adapt to the target harness and evaluation policy; this reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "ecc.eval-harness",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for orchestration or evaluator work. Review the source and adapt to the target harness and evaluation policy; this reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "ecc.benchmark-methodology",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for orchestration or evaluator work. Review the source and adapt to the target harness and evaluation policy; this reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "ecc.benchmark-optimization-loop",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for orchestration or evaluator work. Review the source and adapt to the target harness and evaluation policy; this reference grants no tools or permissions."
+    },
+    {
+      "skill_id": "ecc.mle-workflow",
+      "version_range": "0.1.0",
+      "requirement": "OPTIONAL",
+      "precedence": 60,
+      "reason": "Optional pinned ECC source guidance for orchestration or evaluator work. Review the source and adapt to the target harness and evaluation policy; this reference grants no tools or permissions."
     }
   ],
   "conflict_policy": "BLOCK_AND_ESCALATE",
