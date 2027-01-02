@@ -64,3 +64,26 @@ Monid's public model provides discover/inspect/run/result operations with endpoi
 - **Phase 17:** Calibrate confidence and uncertainty; retain human adjudication, disagreement, rubric version and source-level evidence.
 - **Phase 18:** Run regression evaluations across providers/models/time windows; disclose missing coverage and sampling bias.
 
+
+
+## Automatic Answer Evaluation phases 19–21 — grader reliability and calibration
+
+### Phase 19 — Rubric and input contract audit
+
+Make each evaluation run reproducible from an exact question/rubric/version, maximum marks, model answer, student response artifact and preprocessing configuration. Preserve OCR confidence, handwriting segmentation and red-ink separation evidence so a grading error can be traced to ingestion, OCR, rubric interpretation, model judgement or post-processing. Reject mismatched question IDs and marks ranges. Keep simulated benchmarks separate from actual engine runs.
+
+**Reference methodology:** NVIDIA SkillEvaluator (Apache-2.0) contributes staged evaluator/harness validation concepts; its skill-specific scoring engine is not a replacement for an exam grading rubric. Exit: positive/negative schema fixtures, OCR uncertainty propagation and deterministic rubric checks.
+
+### Phase 20 — Human-adjudicated grader impact evaluation
+
+Compare each candidate grader against a frozen, independently human-adjudicated holdout. Use paired student responses and identical question/rubric/input across candidates. Report exact match, MAE/RMSE, within-tolerance rate, over-mark/under-mark bias, severe grading error, abstention, confidence calibration and subgroup/question-type slices. Include inter-rater agreement and adjudication rules. Do not tune repeatedly on the locked test set.
+
+**Exit evidence:** dataset split/hash, annotator/adjudication protocol, candidate prompt/model/config hashes, per-question metrics, confidence intervals where sample size permits, raw disagreement examples and critical-error analysis.
+
+### Phase 21 — Safety, uncertainty and release gate
+
+Route low OCR confidence, ambiguous rubric mapping, answer-key conflict, out-of-distribution responses and grader disagreement to human review. Ensure critical over-marking/under-marking failure thresholds cannot be averaged away by easy cases. Verify student identity separation and PII minimization; prevent test-set leakage and cross-student contamination. A model update requires complete regression evaluation and rollback criteria.
+
+**Exit evidence:** abstention/override fixtures, PII isolation tests, locked-test integrity, regression report, calibration report and reviewer sign-off.
+
+The phases are PLANNED. No model is declared production-accurate solely because it performs well on synthetic or simulated benchmark tables.
